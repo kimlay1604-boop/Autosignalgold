@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T07:00:58.082057+00:00",
+  "updated": "2026-12-04T15:53:02.240789+00:00",
   "demo": false,
   "ai": false,
-  "last_price": 3669.8,
+  "last_price": 3753.4,
   "prices": {
-    "XAU/USD": 3669.8,
-    "BTC/USD": 51123.37
+    "XAU/USD": 3753.4,
+    "BTC/USD": 51189.24
   },
   "market_view": {},
   "view_bar": {},
@@ -28,6 +28,19 @@
     }
   },
   "signals": [
+    {
+      "id": "202612041430",
+      "symbol": "XAU/USD",
+      "side": "BUY",
+      "time": "2026-12-04T14:30:00+00:00",
+      "entry": 3751.3,
+      "stop": 3741.3,
+      "target": 3766.3,
+      "stop_pips": 100,
+      "target_pips": 150,
+      "status": "SL HIT",
+      "closed_at": "2026-12-04T15:15:00+00:00"
+    },
     {
       "id": "202612040230",
       "symbol": "XAU/USD",
@@ -1574,19 +1587,6 @@
       "target_pips": 150,
       "status": "SL HIT",
       "closed_at": "2026-10-27T00:00:00+00:00"
-    },
-    {
-      "id": "202610262300",
-      "symbol": "XAU/USD",
-      "side": "SELL",
-      "time": "2026-10-26T23:00:00+00:00",
-      "entry": 4024.5,
-      "stop": 4034.5,
-      "target": 4009.5,
-      "stop_pips": 100,
-      "target_pips": 150,
-      "status": "SL HIT",
-      "closed_at": "2026-10-27T04:00:00+00:00"
     }
   ]
 }
