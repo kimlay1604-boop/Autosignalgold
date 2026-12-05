@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-04T22:51:38.214589+00:00",
+  "updated": "2026-12-05T03:57:00.598921+00:00",
   "demo": false,
   "ai": false,
-  "last_price": 3820.1,
+  "last_price": 3783.3,
   "prices": {
-    "XAU/USD": 3820.1,
-    "BTC/USD": 46026.65
+    "XAU/USD": 3783.3,
+    "BTC/USD": 44110.25
   },
   "market_view": {},
   "view_bar": {},
   "rejected": [],
   "stats": {
-    "wins": 42,
-    "losses": 78,
+    "wins": 43,
+    "losses": 77,
     "open": 0
   },
   "stats_by_symbol": {
@@ -22,8 +22,8 @@
       "open": 0
     },
     "BTC/USD": {
-      "wins": 18,
-      "losses": 42,
+      "wins": 19,
+      "losses": 41,
       "open": 0
     }
   },
@@ -79,6 +79,19 @@
       "target_pips": 661,
       "status": "WIN",
       "closed_at": "2026-12-01T23:15:00+00:00"
+    },
+    {
+      "id": "BTC-202612012030",
+      "symbol": "BTC/USD",
+      "side": "SELL",
+      "time": "2026-12-01T20:30:00+00:00",
+      "entry": 60481.56,
+      "stop": 60906.27,
+      "target": 59844.49,
+      "stop_pips": 425,
+      "target_pips": 637,
+      "status": "WIN",
+      "closed_at": "2026-12-01T22:30:00+00:00"
     },
     {
       "id": "202612011530",
@@ -1223,19 +1236,6 @@
       "target_pips": 283,
       "status": "SL HIT",
       "closed_at": "2026-11-08T18:30:00+00:00"
-    },
-    {
-      "id": "BTC-202611080415",
-      "symbol": "BTC/USD",
-      "side": "BUY",
-      "time": "2026-11-08T04:15:00+00:00",
-      "entry": 75834.96,
-      "stop": 75703.75,
-      "target": 76031.77,
-      "stop_pips": 131,
-      "target_pips": 197,
-      "status": "SL HIT",
-      "closed_at": "2026-11-08T05:30:00+00:00"
     },
     {
       "id": "202611061900",
