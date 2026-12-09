@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-08T19:57:20.438783+00:00",
+  "updated": "2026-12-09T04:29:45.524468+00:00",
   "demo": false,
   "ai": false,
-  "last_price": 3792.3,
+  "last_price": 3807.0,
   "prices": {
-    "XAU/USD": 3792.3,
-    "BTC/USD": 47599.61
+    "XAU/USD": 3807.0,
+    "BTC/USD": 47326.36
   },
   "market_view": {},
   "view_bar": {},
   "rejected": [],
   "stats": {
-    "wins": 45,
-    "losses": 75,
+    "wins": 46,
+    "losses": 74,
     "open": 0
   },
   "stats_by_symbol": {
@@ -22,12 +22,38 @@
       "open": 0
     },
     "BTC/USD": {
-      "wins": 19,
-      "losses": 41,
+      "wins": 20,
+      "losses": 40,
       "open": 0
     }
   },
   "signals": [
+    {
+      "id": "BTC-202612090245",
+      "symbol": "BTC/USD",
+      "side": "SELL",
+      "time": "2026-12-09T02:45:00+00:00",
+      "entry": 47011.97,
+      "stop": 47463.76,
+      "target": 46334.29,
+      "stop_pips": 452,
+      "target_pips": 678,
+      "status": "SL HIT",
+      "closed_at": "2026-12-09T04:00:00+00:00"
+    },
+    {
+      "id": "BTC-202612082000",
+      "symbol": "BTC/USD",
+      "side": "BUY",
+      "time": "2026-12-08T20:00:00+00:00",
+      "entry": 47702.99,
+      "stop": 47118.42,
+      "target": 48579.84,
+      "stop_pips": 585,
+      "target_pips": 877,
+      "status": "SL HIT",
+      "closed_at": "2026-12-09T02:30:00+00:00"
+    },
     {
       "id": "BTC-202612081445",
       "symbol": "BTC/USD",
@@ -183,6 +209,19 @@
       "target_pips": 1145,
       "status": "SL HIT",
       "closed_at": "2026-12-06T06:45:00+00:00"
+    },
+    {
+      "id": "BTC-202612060245",
+      "symbol": "BTC/USD",
+      "side": "BUY",
+      "time": "2026-12-06T02:45:00+00:00",
+      "entry": 43694.25,
+      "stop": 42988.37,
+      "target": 44753.07,
+      "stop_pips": 706,
+      "target_pips": 1059,
+      "status": "WIN",
+      "closed_at": "2026-12-06T10:00:00+00:00"
     },
     {
       "id": "202612041430",
@@ -1212,32 +1251,6 @@
       "closed_at": "2026-11-12T06:45:00+00:00"
     },
     {
-      "id": "BTC-202611111500",
-      "symbol": "BTC/USD",
-      "side": "SELL",
-      "time": "2026-11-11T15:00:00+00:00",
-      "entry": 73582.78,
-      "stop": 74020.65,
-      "target": 72925.97,
-      "stop_pips": 438,
-      "target_pips": 657,
-      "status": "SL HIT",
-      "closed_at": "2026-11-11T15:30:00+00:00"
-    },
-    {
-      "id": "BTC-202611111445",
-      "symbol": "BTC/USD",
-      "side": "SELL",
-      "time": "2026-11-11T14:45:00+00:00",
-      "entry": 73484.02,
-      "stop": 73910.72,
-      "target": 72843.98,
-      "stop_pips": 427,
-      "target_pips": 640,
-      "status": "SL HIT",
-      "closed_at": "2026-11-11T15:30:00+00:00"
-    },
-    {
       "id": "202611111230",
       "symbol": "XAU/USD",
       "side": "SELL",
@@ -1249,19 +1262,6 @@
       "target_pips": 150,
       "status": "WIN",
       "closed_at": "2026-11-11T14:30:00+00:00"
-    },
-    {
-      "id": "BTC-202611110745",
-      "symbol": "BTC/USD",
-      "side": "BUY",
-      "time": "2026-11-11T07:45:00+00:00",
-      "entry": 73992.29,
-      "stop": 73599.85,
-      "target": 74580.95,
-      "stop_pips": 392,
-      "target_pips": 589,
-      "status": "SL HIT",
-      "closed_at": "2026-11-11T09:00:00+00:00"
     },
     {
       "id": "202611110530",
