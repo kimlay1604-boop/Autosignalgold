@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12T23:33:23.267206+00:00",
+  "updated": "2026-12-13T10:16:17.869031+00:00",
   "demo": false,
   "ai": false,
   "last_price": 3743.7,
   "prices": {
     "XAU/USD": 3743.7,
-    "BTC/USD": 47534.15
+    "BTC/USD": 48051.47
   },
   "market_view": {},
   "view_bar": {},
@@ -28,6 +28,32 @@
     }
   },
   "signals": [
+    {
+      "id": "BTC-202612130145",
+      "symbol": "BTC/USD",
+      "side": "BUY",
+      "time": "2026-12-13T01:45:00+00:00",
+      "entry": 47858.81,
+      "stop": 47611.24,
+      "target": 48230.16,
+      "stop_pips": 248,
+      "target_pips": 371,
+      "status": "WIN",
+      "closed_at": "2026-12-13T05:00:00+00:00"
+    },
+    {
+      "id": "BTC-202612130030",
+      "symbol": "BTC/USD",
+      "side": "SELL",
+      "time": "2026-12-13T00:30:00+00:00",
+      "entry": 47716.31,
+      "stop": 47993.67,
+      "target": 47300.27,
+      "stop_pips": 277,
+      "target_pips": 416,
+      "status": "SL HIT",
+      "closed_at": "2026-12-13T03:00:00+00:00"
+    },
     {
       "id": "BTC-202612112300",
       "symbol": "BTC/USD",
@@ -1329,19 +1355,6 @@
       "closed_at": "2026-11-15T20:45:00+00:00"
     },
     {
-      "id": "BTC-202611150930",
-      "symbol": "BTC/USD",
-      "side": "BUY",
-      "time": "2026-11-15T09:30:00+00:00",
-      "entry": 65426.19,
-      "stop": 64574.49,
-      "target": 66703.74,
-      "stop_pips": 852,
-      "target_pips": 1278,
-      "status": "SL HIT",
-      "closed_at": "2026-11-15T14:30:00+00:00"
-    },
-    {
       "id": "202611130800",
       "symbol": "XAU/USD",
       "side": "SELL",
@@ -1379,19 +1392,6 @@
       "target_pips": 150,
       "status": "SL HIT",
       "closed_at": "2026-11-13T05:30:00+00:00"
-    },
-    {
-      "id": "BTC-202611120045",
-      "symbol": "BTC/USD",
-      "side": "SELL",
-      "time": "2026-11-12T00:45:00+00:00",
-      "entry": 73993.98,
-      "stop": 74468.01,
-      "target": 73282.94,
-      "stop_pips": 474,
-      "target_pips": 711,
-      "status": "WIN",
-      "closed_at": "2026-11-12T09:00:00+00:00"
     },
     {
       "id": "202611111230",
