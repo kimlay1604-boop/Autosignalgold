@@ -1,33 +1,59 @@
 {
-  "updated": "2026-12-16T17:35:41.817431+00:00",
+  "updated": "2026-12-16T23:33:28.638138+00:00",
   "demo": false,
   "ai": false,
-  "last_price": 3642.2,
+  "last_price": 3693.6,
   "prices": {
-    "XAU/USD": 3642.2,
-    "BTC/USD": 42818.8
+    "XAU/USD": 3693.6,
+    "BTC/USD": 43944.42
   },
   "market_view": {},
   "view_bar": {},
   "rejected": [],
   "stats": {
     "wins": 50,
-    "losses": 70,
-    "open": 0
+    "losses": 68,
+    "open": 2
   },
   "stats_by_symbol": {
     "XAU/USD": {
       "wins": 24,
-      "losses": 36,
-      "open": 0
+      "losses": 35,
+      "open": 1
     },
     "BTC/USD": {
       "wins": 26,
-      "losses": 34,
-      "open": 0
+      "losses": 33,
+      "open": 1
     }
   },
   "signals": [
+    {
+      "id": "202612162315",
+      "symbol": "XAU/USD",
+      "side": "BUY",
+      "time": "2026-12-16T23:15:00+00:00",
+      "entry": 3693.6,
+      "stop": 3683.6,
+      "target": 3708.6,
+      "stop_pips": 100,
+      "target_pips": 150,
+      "status": "OPEN",
+      "closed_at": null
+    },
+    {
+      "id": "BTC-202612162215",
+      "symbol": "BTC/USD",
+      "side": "BUY",
+      "time": "2026-12-16T22:15:00+00:00",
+      "entry": 44062.29,
+      "stop": 43608.11,
+      "target": 44743.56,
+      "stop_pips": 454,
+      "target_pips": 681,
+      "status": "OPEN",
+      "closed_at": null
+    },
     {
       "id": "202612160100",
       "symbol": "XAU/USD",
@@ -1355,19 +1381,6 @@
       "closed_at": "2026-11-17T11:45:00+00:00"
     },
     {
-      "id": "BTC-202611170415",
-      "symbol": "BTC/USD",
-      "side": "BUY",
-      "time": "2026-11-17T04:15:00+00:00",
-      "entry": 64923.63,
-      "stop": 64487.72,
-      "target": 65577.49,
-      "stop_pips": 436,
-      "target_pips": 654,
-      "status": "SL HIT",
-      "closed_at": "2026-11-17T06:30:00+00:00"
-    },
-    {
       "id": "202611170300",
       "symbol": "XAU/USD",
       "side": "BUY",
@@ -1574,19 +1587,6 @@
       "target_pips": 150,
       "status": "SL HIT",
       "closed_at": "2026-11-05T16:00:00+00:00"
-    },
-    {
-      "id": "202611032345",
-      "symbol": "XAU/USD",
-      "side": "BUY",
-      "time": "2026-11-03T23:45:00+00:00",
-      "entry": 3947.2,
-      "stop": 3937.2,
-      "target": 3962.2,
-      "stop_pips": 100,
-      "target_pips": 150,
-      "status": "SL HIT",
-      "closed_at": "2026-11-04T00:30:00+00:00"
     }
   ]
 }
