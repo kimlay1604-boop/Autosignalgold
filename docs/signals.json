@@ -1,33 +1,46 @@
 {
-  "updated": "2026-12-16T23:33:28.638138+00:00",
+  "updated": "2026-12-17T03:31:19.290510+00:00",
   "demo": false,
   "ai": false,
-  "last_price": 3693.6,
+  "last_price": 3699.5,
   "prices": {
-    "XAU/USD": 3693.6,
-    "BTC/USD": 43944.42
+    "XAU/USD": 3699.5,
+    "BTC/USD": 44847.47
   },
   "market_view": {},
   "view_bar": {},
   "rejected": [],
   "stats": {
-    "wins": 50,
-    "losses": 68,
-    "open": 2
+    "wins": 53,
+    "losses": 67,
+    "open": 0
   },
   "stats_by_symbol": {
     "XAU/USD": {
       "wins": 24,
-      "losses": 35,
-      "open": 1
+      "losses": 36,
+      "open": 0
     },
     "BTC/USD": {
-      "wins": 26,
-      "losses": 33,
-      "open": 1
+      "wins": 29,
+      "losses": 31,
+      "open": 0
     }
   },
   "signals": [
+    {
+      "id": "BTC-202612170030",
+      "symbol": "BTC/USD",
+      "side": "BUY",
+      "time": "2026-12-17T00:30:00+00:00",
+      "entry": 44392.26,
+      "stop": 43878.43,
+      "target": 45163.01,
+      "stop_pips": 514,
+      "target_pips": 771,
+      "status": "WIN",
+      "closed_at": "2026-12-17T01:30:00+00:00"
+    },
     {
       "id": "202612162315",
       "symbol": "XAU/USD",
@@ -38,8 +51,8 @@
       "target": 3708.6,
       "stop_pips": 100,
       "target_pips": 150,
-      "status": "OPEN",
-      "closed_at": null
+      "status": "SL HIT",
+      "closed_at": "2026-12-16T23:30:00+00:00"
     },
     {
       "id": "BTC-202612162215",
@@ -51,8 +64,8 @@
       "target": 44743.56,
       "stop_pips": 454,
       "target_pips": 681,
-      "status": "OPEN",
-      "closed_at": null
+      "status": "WIN",
+      "closed_at": "2026-12-17T01:00:00+00:00"
     },
     {
       "id": "202612160100",
@@ -183,6 +196,32 @@
       "target_pips": 150,
       "status": "SL HIT",
       "closed_at": "2026-12-14T05:15:00+00:00"
+    },
+    {
+      "id": "BTC-202612132145",
+      "symbol": "BTC/USD",
+      "side": "SELL",
+      "time": "2026-12-13T21:45:00+00:00",
+      "entry": 47869.27,
+      "stop": 48099.69,
+      "target": 47523.64,
+      "stop_pips": 230,
+      "target_pips": 346,
+      "status": "WIN",
+      "closed_at": "2026-12-14T01:00:00+00:00"
+    },
+    {
+      "id": "BTC-202612132100",
+      "symbol": "BTC/USD",
+      "side": "BUY",
+      "time": "2026-12-13T21:00:00+00:00",
+      "entry": 47934.05,
+      "stop": 47688.08,
+      "target": 48303.0,
+      "stop_pips": 246,
+      "target_pips": 369,
+      "status": "SL HIT",
+      "closed_at": "2026-12-13T22:00:00+00:00"
     },
     {
       "id": "BTC-202612131115",
@@ -1303,19 +1342,6 @@
       "closed_at": "2026-11-17T20:00:00+00:00"
     },
     {
-      "id": "BTC-202611171600",
-      "symbol": "BTC/USD",
-      "side": "SELL",
-      "time": "2026-11-17T16:00:00+00:00",
-      "entry": 64143.22,
-      "stop": 64886.21,
-      "target": 63028.74,
-      "stop_pips": 743,
-      "target_pips": 1114,
-      "status": "SL HIT",
-      "closed_at": "2026-11-17T23:00:00+00:00"
-    },
-    {
       "id": "202611171545",
       "symbol": "XAU/USD",
       "side": "BUY",
@@ -1327,19 +1353,6 @@
       "target_pips": 150,
       "status": "SL HIT",
       "closed_at": "2026-11-17T16:15:00+00:00"
-    },
-    {
-      "id": "BTC-202611171300",
-      "symbol": "BTC/USD",
-      "side": "BUY",
-      "time": "2026-11-17T13:00:00+00:00",
-      "entry": 64999.52,
-      "stop": 64588.71,
-      "target": 65615.74,
-      "stop_pips": 411,
-      "target_pips": 616,
-      "status": "SL HIT",
-      "closed_at": "2026-11-17T15:00:00+00:00"
     },
     {
       "id": "202611171030",
@@ -1364,19 +1377,6 @@
       "target": 3845.1,
       "stop_pips": 100,
       "target_pips": 150,
-      "status": "SL HIT",
-      "closed_at": "2026-11-17T11:45:00+00:00"
-    },
-    {
-      "id": "BTC-202611170615",
-      "symbol": "BTC/USD",
-      "side": "SELL",
-      "time": "2026-11-17T06:15:00+00:00",
-      "entry": 64527.05,
-      "stop": 64928.35,
-      "target": 63925.11,
-      "stop_pips": 401,
-      "target_pips": 602,
       "status": "SL HIT",
       "closed_at": "2026-11-17T11:45:00+00:00"
     },
