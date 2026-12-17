@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T16:55:17.436027+00:00",
+  "updated": "2026-12-17T20:51:32.801328+00:00",
   "demo": false,
   "ai": false,
-  "last_price": 3697.5,
+  "last_price": 3731.8,
   "prices": {
-    "XAU/USD": 3697.5,
-    "BTC/USD": 45735.87
+    "XAU/USD": 3731.8,
+    "BTC/USD": 46022.11
   },
   "market_view": {},
   "view_bar": {},
