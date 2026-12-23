@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-23T03:27:42.279164+00:00",
+  "updated": "2026-12-23T10:37:56.246358+00:00",
   "demo": false,
   "ai": false,
-  "last_price": 3618.6,
+  "last_price": 3619.2,
   "prices": {
-    "XAU/USD": 3618.6,
-    "BTC/USD": 46978.69
+    "XAU/USD": 3619.2,
+    "BTC/USD": 47182.7
   },
   "market_view": {},
   "view_bar": {},
   "rejected": [],
   "stats": {
     "wins": 53,
-    "losses": 67,
-    "open": 0
+    "losses": 66,
+    "open": 1
   },
   "stats_by_symbol": {
     "XAU/USD": {
       "wins": 27,
-      "losses": 33,
-      "open": 0
+      "losses": 32,
+      "open": 1
     },
     "BTC/USD": {
       "wins": 26,
@@ -28,6 +28,32 @@
     }
   },
   "signals": [
+    {
+      "id": "202612230800",
+      "symbol": "XAU/USD",
+      "side": "BUY",
+      "time": "2026-12-23T08:00:00+00:00",
+      "entry": 3621.8,
+      "stop": 3611.8,
+      "target": 3636.8,
+      "stop_pips": 100,
+      "target_pips": 150,
+      "status": "OPEN",
+      "closed_at": null
+    },
+    {
+      "id": "202612230415",
+      "symbol": "XAU/USD",
+      "side": "SELL",
+      "time": "2026-12-23T04:15:00+00:00",
+      "entry": 3604.0,
+      "stop": 3614.0,
+      "target": 3589.0,
+      "stop_pips": 100,
+      "target_pips": 150,
+      "status": "SL HIT",
+      "closed_at": "2026-12-23T05:45:00+00:00"
+    },
     {
       "id": "202612222300",
       "symbol": "XAU/USD",
@@ -107,6 +133,19 @@
       "closed_at": "2026-12-22T05:15:00+00:00"
     },
     {
+      "id": "202612210645",
+      "symbol": "XAU/USD",
+      "side": "SELL",
+      "time": "2026-12-21T06:45:00+00:00",
+      "entry": 3670.6,
+      "stop": 3680.6,
+      "target": 3655.6,
+      "stop_pips": 100,
+      "target_pips": 150,
+      "status": "WIN",
+      "closed_at": "2026-12-21T12:15:00+00:00"
+    },
+    {
       "id": "202612210630",
       "symbol": "XAU/USD",
       "side": "SELL",
@@ -133,6 +172,32 @@
       "closed_at": "2026-12-21T05:30:00+00:00"
     },
     {
+      "id": "202612210430",
+      "symbol": "XAU/USD",
+      "side": "BUY",
+      "time": "2026-12-21T04:30:00+00:00",
+      "entry": 3683.7,
+      "stop": 3673.7,
+      "target": 3698.7,
+      "stop_pips": 100,
+      "target_pips": 150,
+      "status": "SL HIT",
+      "closed_at": "2026-12-21T05:30:00+00:00"
+    },
+    {
+      "id": "202612210415",
+      "symbol": "XAU/USD",
+      "side": "SELL",
+      "time": "2026-12-21T04:15:00+00:00",
+      "entry": 3673.8,
+      "stop": 3683.8,
+      "target": 3658.8,
+      "stop_pips": 100,
+      "target_pips": 150,
+      "status": "SL HIT",
+      "closed_at": "2026-12-21T04:45:00+00:00"
+    },
+    {
       "id": "202612210345",
       "symbol": "XAU/USD",
       "side": "SELL",
@@ -153,6 +218,19 @@
       "entry": 3685.1,
       "stop": 3675.1,
       "target": 3700.1,
+      "stop_pips": 100,
+      "target_pips": 150,
+      "status": "WIN",
+      "closed_at": "2026-12-21T00:15:00+00:00"
+    },
+    {
+      "id": "202612202300",
+      "symbol": "XAU/USD",
+      "side": "BUY",
+      "time": "2026-12-20T23:00:00+00:00",
+      "entry": 3686.4,
+      "stop": 3676.4,
+      "target": 3701.4,
       "stop_pips": 100,
       "target_pips": 150,
       "status": "WIN",
@@ -1509,84 +1587,6 @@
       "target_pips": 150,
       "status": "WIN",
       "closed_at": "2026-11-17T05:30:00+00:00"
-    },
-    {
-      "id": "202611161545",
-      "symbol": "XAU/USD",
-      "side": "SELL",
-      "time": "2026-11-16T15:45:00+00:00",
-      "entry": 3861.9,
-      "stop": 3871.9,
-      "target": 3846.9,
-      "stop_pips": 100,
-      "target_pips": 150,
-      "status": "SL HIT",
-      "closed_at": "2026-11-16T17:00:00+00:00"
-    },
-    {
-      "id": "202611161445",
-      "symbol": "XAU/USD",
-      "side": "BUY",
-      "time": "2026-11-16T14:45:00+00:00",
-      "entry": 3881.8,
-      "stop": 3871.8,
-      "target": 3896.8,
-      "stop_pips": 100,
-      "target_pips": 150,
-      "status": "SL HIT",
-      "closed_at": "2026-11-16T15:15:00+00:00"
-    },
-    {
-      "id": "202611161430",
-      "symbol": "XAU/USD",
-      "side": "BUY",
-      "time": "2026-11-16T14:30:00+00:00",
-      "entry": 3882.4,
-      "stop": 3872.4,
-      "target": 3897.4,
-      "stop_pips": 100,
-      "target_pips": 150,
-      "status": "SL HIT",
-      "closed_at": "2026-11-16T15:15:00+00:00"
-    },
-    {
-      "id": "202611130800",
-      "symbol": "XAU/USD",
-      "side": "SELL",
-      "time": "2026-11-13T08:00:00+00:00",
-      "entry": 3903.2,
-      "stop": 3913.2,
-      "target": 3888.2,
-      "stop_pips": 100,
-      "target_pips": 150,
-      "status": "WIN",
-      "closed_at": "2026-11-13T13:15:00+00:00"
-    },
-    {
-      "id": "202611130745",
-      "symbol": "XAU/USD",
-      "side": "SELL",
-      "time": "2026-11-13T07:45:00+00:00",
-      "entry": 3902.0,
-      "stop": 3912.0,
-      "target": 3887.0,
-      "stop_pips": 100,
-      "target_pips": 150,
-      "status": "WIN",
-      "closed_at": "2026-11-13T13:15:00+00:00"
-    },
-    {
-      "id": "202611130315",
-      "symbol": "XAU/USD",
-      "side": "BUY",
-      "time": "2026-11-13T03:15:00+00:00",
-      "entry": 3920.7,
-      "stop": 3910.7,
-      "target": 3935.7,
-      "stop_pips": 100,
-      "target_pips": 150,
-      "status": "SL HIT",
-      "closed_at": "2026-11-13T05:30:00+00:00"
     }
   ]
 }
