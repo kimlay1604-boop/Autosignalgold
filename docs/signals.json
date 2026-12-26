@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-26T00:55:35.949644+00:00",
+  "updated": "2026-12-26T06:52:25.283316+00:00",
   "demo": false,
   "ai": false,
   "last_price": 3644.8,
   "prices": {
     "XAU/USD": 3644.8,
-    "BTC/USD": 49927.92
+    "BTC/USD": 48899.3
   },
   "market_view": {},
   "view_bar": {},
   "rejected": [],
   "stats": {
-    "wins": 51,
-    "losses": 69,
-    "open": 0
+    "wins": 49,
+    "losses": 70,
+    "open": 1
   },
   "stats_by_symbol": {
     "XAU/USD": {
@@ -22,12 +22,38 @@
       "open": 0
     },
     "BTC/USD": {
-      "wins": 24,
-      "losses": 36,
-      "open": 0
+      "wins": 22,
+      "losses": 37,
+      "open": 1
     }
   },
   "signals": [
+    {
+      "id": "BTC-202612260345",
+      "symbol": "BTC/USD",
+      "side": "SELL",
+      "time": "2026-12-26T03:45:00+00:00",
+      "entry": 48983.11,
+      "stop": 49413.99,
+      "target": 48336.78,
+      "stop_pips": 431,
+      "target_pips": 646,
+      "status": "OPEN",
+      "closed_at": null
+    },
+    {
+      "id": "BTC-202612252215",
+      "symbol": "BTC/USD",
+      "side": "BUY",
+      "time": "2026-12-25T22:15:00+00:00",
+      "entry": 49803.32,
+      "stop": 49389.37,
+      "target": 50424.25,
+      "stop_pips": 414,
+      "target_pips": 621,
+      "status": "SL HIT",
+      "closed_at": "2026-12-26T03:00:00+00:00"
+    },
     {
       "id": "BTC-202612251530",
       "symbol": "BTC/USD",
@@ -1329,19 +1355,6 @@
       "closed_at": "2026-12-01T23:15:00+00:00"
     },
     {
-      "id": "BTC-202612012030",
-      "symbol": "BTC/USD",
-      "side": "SELL",
-      "time": "2026-12-01T20:30:00+00:00",
-      "entry": 60481.56,
-      "stop": 60906.27,
-      "target": 59844.49,
-      "stop_pips": 425,
-      "target_pips": 637,
-      "status": "WIN",
-      "closed_at": "2026-12-01T22:30:00+00:00"
-    },
-    {
       "id": "202612011530",
       "symbol": "XAU/USD",
       "side": "SELL",
@@ -1379,19 +1392,6 @@
       "target_pips": 150,
       "status": "WIN",
       "closed_at": "2026-12-01T07:00:00+00:00"
-    },
-    {
-      "id": "BTC-202611302345",
-      "symbol": "BTC/USD",
-      "side": "BUY",
-      "time": "2026-11-30T23:45:00+00:00",
-      "entry": 59539.45,
-      "stop": 58985.0,
-      "target": 60371.13,
-      "stop_pips": 554,
-      "target_pips": 832,
-      "status": "WIN",
-      "closed_at": "2026-12-01T02:30:00+00:00"
     },
     {
       "id": "202611301330",
