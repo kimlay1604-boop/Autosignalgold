@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-27T01:44:42.834905+00:00",
+  "updated": "2026-12-27T07:48:22.114975+00:00",
   "demo": false,
   "ai": false,
   "last_price": 3644.8,
   "prices": {
     "XAU/USD": 3644.8,
-    "BTC/USD": 49256.07
+    "BTC/USD": 49553.22
   },
   "market_view": {},
   "view_bar": {},
   "rejected": [],
   "stats": {
     "wins": 49,
-    "losses": 69,
-    "open": 2
+    "losses": 70,
+    "open": 1
   },
   "stats_by_symbol": {
     "XAU/USD": {
@@ -23,11 +23,24 @@
     },
     "BTC/USD": {
       "wins": 22,
-      "losses": 36,
-      "open": 2
+      "losses": 37,
+      "open": 1
     }
   },
   "signals": [
+    {
+      "id": "BTC-202612270715",
+      "symbol": "BTC/USD",
+      "side": "BUY",
+      "time": "2026-12-27T07:15:00+00:00",
+      "entry": 49494.08,
+      "stop": 49294.53,
+      "target": 49793.4,
+      "stop_pips": 200,
+      "target_pips": 299,
+      "status": "OPEN",
+      "closed_at": null
+    },
     {
       "id": "BTC-202612270045",
       "symbol": "BTC/USD",
@@ -38,8 +51,8 @@
       "target": 48825.41,
       "stop_pips": 246,
       "target_pips": 369,
-      "status": "OPEN",
-      "closed_at": null
+      "status": "SL HIT",
+      "closed_at": "2026-12-27T07:00:00+00:00"
     },
     {
       "id": "BTC-202612270015",
@@ -77,8 +90,8 @@
       "target": 49719.94,
       "stop_pips": 257,
       "target_pips": 385,
-      "status": "OPEN",
-      "closed_at": null
+      "status": "SL HIT",
+      "closed_at": "2026-12-26T22:15:00+00:00"
     },
     {
       "id": "BTC-202612260345",
@@ -1197,19 +1210,6 @@
       "target_pips": 150,
       "status": "SL HIT",
       "closed_at": "2026-12-08T14:15:00+00:00"
-    },
-    {
-      "id": "BTC-202612080645",
-      "symbol": "BTC/USD",
-      "side": "BUY",
-      "time": "2026-12-08T06:45:00+00:00",
-      "entry": 47574.4,
-      "stop": 47128.6,
-      "target": 48243.1,
-      "stop_pips": 446,
-      "target_pips": 669,
-      "status": "SL HIT",
-      "closed_at": "2026-12-08T14:30:00+00:00"
     },
     {
       "id": "202612072115",
