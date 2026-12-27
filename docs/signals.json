@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-27T07:48:22.114975+00:00",
+  "updated": "2026-12-27T14:56:12.432163+00:00",
   "demo": false,
   "ai": false,
   "last_price": 3644.8,
   "prices": {
     "XAU/USD": 3644.8,
-    "BTC/USD": 49553.22
+    "BTC/USD": 49800.98
   },
   "market_view": {},
   "view_bar": {},
   "rejected": [],
   "stats": {
-    "wins": 49,
+    "wins": 50,
     "losses": 70,
-    "open": 1
+    "open": 0
   },
   "stats_by_symbol": {
     "XAU/USD": {
@@ -22,9 +22,9 @@
       "open": 0
     },
     "BTC/USD": {
-      "wins": 22,
+      "wins": 23,
       "losses": 37,
-      "open": 1
+      "open": 0
     }
   },
   "signals": [
@@ -38,8 +38,8 @@
       "target": 49793.4,
       "stop_pips": 200,
       "target_pips": 299,
-      "status": "OPEN",
-      "closed_at": null
+      "status": "WIN",
+      "closed_at": "2026-12-27T08:15:00+00:00"
     },
     {
       "id": "BTC-202612270045",
